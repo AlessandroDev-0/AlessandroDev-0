@@ -21,7 +21,7 @@ Tenho como desejo, me tornar cada vez melhor nessa área, pois, quem não gosta 
 <div align="left">
   <p align="center">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=py,js,mysql,git,github,css,tailwind,html,figma,windows" />
+    <img src="https://skillicons.dev/icons?i=py,js,mysql,git,github,css,tailwind,html,godot,figma,windows,vscode,visualstudio" />
   </a>
 </p>
   
